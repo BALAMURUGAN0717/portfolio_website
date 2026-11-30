@@ -605,12 +605,12 @@ export const Hero: React.FC = () => {
 
                   {/* Mobile Profile Photo: clearly visible, proportionate and nicely illuminated (< md) */}
                   <div className="flex md:hidden justify-center items-center w-full my-1 sm:my-2">
-                    <div className="relative flex justify-center items-center">
+                    <div className="relative flex justify-center items-center max-w-full">
                       <div className="absolute inset-0 bg-red-600/35 blur-2xl rounded-full scale-110 pointer-events-none" />
                       <img
                         src={HERO.photo || '/media/profile.png'}
                         alt={HERO.imageAlt}
-                        className="relative z-10 w-auto h-auto max-w-[190px] xs:max-w-[220px] sm:max-w-[260px] max-h-[27vh] xs:max-h-[30vh] sm:max-h-[35vh] object-contain object-bottom drop-shadow-[0_14px_40px_rgba(220,38,38,0.45)] select-none transition-transform duration-300 hover:scale-105"
+                        className="relative z-10 w-auto h-auto max-w-[210px] xs:max-w-[240px] sm:max-w-[270px] max-h-[29vh] xs:max-h-[32vh] sm:max-h-[36vh] object-contain object-bottom drop-shadow-[0_14px_40px_rgba(220,38,38,0.45)] select-none transition-transform duration-300 hover:scale-105 [mask-image:linear-gradient(to_bottom,black_85%,transparent_100%)] [-webkit-mask-image:linear-gradient(to_bottom,black_85%,transparent_100%)]"
                       />
                     </div>
                   </div>
@@ -648,12 +648,13 @@ export const Hero: React.FC = () => {
 
               {/* Right Column: Standalone Profile Photo (visible on md+) */}
               <div className="hidden md:flex md:col-span-5 justify-center lg:justify-end items-center pointer-events-auto min-w-0">
-                <div data-hero-copy className="w-full flex justify-center lg:justify-end items-center">
-                  <div className="relative flex justify-center lg:justify-end items-center w-full">
+                <div data-hero-copy className="w-full flex justify-center lg:justify-end items-center min-w-0">
+                  <div className="relative flex justify-center lg:justify-end items-center w-full max-w-full">
+                    <div className="absolute inset-0 bg-red-600/25 blur-3xl rounded-full scale-105 pointer-events-none" />
                     <img
                       src={HERO.photo || '/media/profile.png'}
                       alt={HERO.imageAlt}
-                      className="w-full max-w-[280px] md:max-w-[340px] lg:max-w-[460px] xl:max-w-[560px] 2xl:max-w-[640px] max-h-[60vh] md:max-h-[65vh] lg:max-h-[75vh] xl:max-h-[82vh] object-contain object-bottom drop-shadow-[0_12px_40px_rgba(220,38,38,0.28)] hover:drop-shadow-[0_16px_50px_rgba(255,42,59,0.42)] transition-all duration-500 pointer-events-auto select-none"
+                      className="w-full h-auto max-w-[290px] md:max-w-[340px] lg:max-w-[440px] xl:max-w-[520px] 2xl:max-w-[600px] max-h-[60vh] md:max-h-[65vh] lg:max-h-[75vh] xl:max-h-[82vh] object-contain object-bottom drop-shadow-[0_14px_45px_rgba(220,38,38,0.35)] hover:drop-shadow-[0_18px_55px_rgba(255,42,59,0.5)] transition-all duration-500 hover:scale-[1.02] pointer-events-auto select-none [mask-image:linear-gradient(to_bottom,black_86%,transparent_100%)] [-webkit-mask-image:linear-gradient(to_bottom,black_86%,transparent_100%)]"
                     />
                   </div>
                 </div>
