@@ -160,26 +160,28 @@ export const PORTFOLIO_PROJECTS: Project[] = [
     liveUrl: 'https://animaldetection-cv.vercel.app/',
   },
   {
-    id: 'portfolio-website',
+    id: 'cocoa-wonderland',
     kind: 'software',
-    title: 'Portfolio Website',
-    subtitle: 'Responsive Web Design',
-    category: 'Frontend Development',
-    poster: '/assets/thumbnails/project-3-1.jpg',
+    title: 'COCOA WONDERLAND',
+    subtitle: 'Luxury Chocolate E-Commerce Website',
+    category: 'Frontend / E-Commerce',
+    poster: '/assets/thumbnails/cocoa-wonderland.jpg',
     description:
-      'Developed a responsive portfolio website using HTML, CSS, Bootstrap and JavaScript with responsive layouts for mobile and desktop.',
-    tags: ['HTML', 'CSS', 'Bootstrap', 'JavaScript'],
+      'A premium luxury chocolate e-commerce website featuring interactive product showcases, chocolate collections, shopping cart, and personalized gift hamper builder.',
+    tags: ['HTML', 'CSS', 'JavaScript'],
+    liveUrl: 'https://cocoawonderland.vercel.app/',
   },
   {
-    id: 'javascript-calculator',
+    id: 'maison-aura',
     kind: 'software',
-    title: 'JavaScript Calculator',
-    subtitle: 'Interactive Calculation Utility',
-    category: 'JavaScript Web App',
-    poster: '/assets/thumbnails/project-4-1.jpg',
+    title: 'MAISON AURA – Luxury Perfume Website',
+    subtitle: 'Interactive 3D-Inspired Fragrance Showcase',
+    category: 'Frontend / React',
+    poster: '/assets/thumbnails/maison-aura.jpg',
     description:
-      'Developed a calculator using HTML, CSS and JavaScript with interactive buttons and a dynamic display. Implemented real-time calculation logic.',
-    tags: ['HTML', 'CSS', 'JavaScript'],
+      'Designed and developed a premium luxury perfume website featuring elegant product showcases, interactive 3D-inspired perfume bottle animations, six unique fragrance collections, smooth transitions, and a modern responsive user interface.',
+    tags: ['HTML', 'CSS', 'JavaScript', 'React'],
+    liveUrl: 'https://perfumeaura-plum.vercel.app/',
   },
 ];
 
@@ -252,7 +254,7 @@ export const SERVICES_PRICING: ServiceItem[] = [];
 export const CLIENT_STATS = [
   { id: 'stat-1', value: 5, suffix: '', label: 'Projects Built' },
   { id: 'stat-2', value: 11, suffix: '+', label: 'Tech Stack Skills' },
-  { id: 'stat-3', value: 3, suffix: '', label: 'Live Deployed Apps' },
+  { id: 'stat-3', value: 5, suffix: '', label: 'Live Deployed Apps' },
 ] as const;
 
 /* Derived – do not edit */
