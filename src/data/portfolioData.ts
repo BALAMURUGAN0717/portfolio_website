@@ -194,6 +194,17 @@ export const PORTFOLIO_PROJECTS: Project[] = [
       'Smart career management dashboard to organize job applications, track interviews, and manage your career journey with client-side persistence.',
     liveUrl: 'https://track-vb.vercel.app/',
   },
+  {
+    id: 'student-learnova',
+    kind: 'software',
+    title: 'Student Learnova',
+    subtitle: 'Modern Student Learning Platform',
+    category: 'Web Application',
+    poster: '/assets/thumbnails/student-learnova.jpg',
+    description:
+      'A modern student learning platform designed to provide an engaging and user-friendly learning experience.',
+    liveUrl: 'https://studentlearnova.vercel.app/',
+  },
 ];
 
 /* ───────────── 8. EXPERIENCE & TRAINING ───────────── */
@@ -263,9 +274,9 @@ export const SERVICES_PRICING: ServiceItem[] = [];
 
 /* ───────────── 9. HEADLINE NUMBERS (under hero) ───────────── */
 export const CLIENT_STATS = [
-  { id: 'stat-1', value: 6, suffix: '', label: 'Projects Built' },
+  { id: 'stat-1', value: 7, suffix: '', label: 'Projects Built' },
   { id: 'stat-2', value: 11, suffix: '+', label: 'Tech Stack Skills' },
-  { id: 'stat-3', value: 6, suffix: '', label: 'Live Deployed Apps' },
+  { id: 'stat-3', value: 7, suffix: '', label: 'Live Deployed Apps' },
 ] as const;
 
 /* Derived – do not edit */
