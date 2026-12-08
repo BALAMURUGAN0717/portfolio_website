@@ -183,6 +183,17 @@ export const PORTFOLIO_PROJECTS: Project[] = [
     tags: ['HTML', 'CSS', 'JavaScript', 'React'],
     liveUrl: 'https://perfumeaura-plum.vercel.app/',
   },
+  {
+    id: 'track-vb',
+    kind: 'software',
+    title: 'Track VB',
+    subtitle: 'Career Management & Job Tracking Dashboard',
+    category: 'Web Application',
+    poster: '/assets/thumbnails/track-vb.jpg',
+    description:
+      'Smart career management dashboard to organize job applications, track interviews, and manage your career journey with client-side persistence.',
+    liveUrl: 'https://track-vb.vercel.app/',
+  },
 ];
 
 /* ───────────── 8. EXPERIENCE & TRAINING ───────────── */
@@ -252,9 +263,9 @@ export const SERVICES_PRICING: ServiceItem[] = [];
 
 /* ───────────── 9. HEADLINE NUMBERS (under hero) ───────────── */
 export const CLIENT_STATS = [
-  { id: 'stat-1', value: 5, suffix: '', label: 'Projects Built' },
+  { id: 'stat-1', value: 6, suffix: '', label: 'Projects Built' },
   { id: 'stat-2', value: 11, suffix: '+', label: 'Tech Stack Skills' },
-  { id: 'stat-3', value: 5, suffix: '', label: 'Live Deployed Apps' },
+  { id: 'stat-3', value: 6, suffix: '', label: 'Live Deployed Apps' },
 ] as const;
 
 /* Derived – do not edit */
