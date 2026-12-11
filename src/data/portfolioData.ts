@@ -205,6 +205,28 @@ export const PORTFOLIO_PROJECTS: Project[] = [
       'A modern student learning platform designed to provide an engaging and user-friendly learning experience.',
     liveUrl: 'https://studentlearnova.vercel.app/',
   },
+  {
+    id: 'toyverse',
+    kind: 'software',
+    title: 'TOYVERSE – Play More, Pay Less!',
+    subtitle: 'Affordable Toys E-Commerce Website',
+    category: 'E-Commerce Website',
+    poster: '/assets/thumbnails/toyverse.jpg',
+    description:
+      'An interactive online toy shopping platform designed to explore and discover toys with an enjoyable shopping experience.',
+    liveUrl: 'https://toy-universe-07.vercel.app/',
+  },
+  {
+    id: 'nexora',
+    kind: 'software',
+    title: 'NEXORA – One Platform. Every Service. Zero Hassle.',
+    subtitle: 'Multi-Service Booking & Management Platform',
+    category: 'Service Platform',
+    poster: '/assets/thumbnails/nexora.jpg',
+    description:
+      'NEXORA is a modern multi-service booking and management platform designed to bring different services together in one convenient place, offering users a seamless booking experience.',
+    liveUrl: 'https://nexoraplatform-jwhf.vercel.app/',
+  },
 ];
 
 /* ───────────── 8. EXPERIENCE & TRAINING ───────────── */
@@ -274,9 +296,14 @@ export const SERVICES_PRICING: ServiceItem[] = [];
 
 /* ───────────── 9. HEADLINE NUMBERS (under hero) ───────────── */
 export const CLIENT_STATS = [
-  { id: 'stat-1', value: 7, suffix: '', label: 'Projects Built' },
-  { id: 'stat-2', value: 11, suffix: '+', label: 'Tech Stack Skills' },
-  { id: 'stat-3', value: 7, suffix: '', label: 'Live Deployed Apps' },
+  { id: 'stat-1', value: PORTFOLIO_PROJECTS.length, suffix: '', label: 'Projects Built' },
+  { id: 'stat-2', value: SKILL_CARDS.length, suffix: '+', label: 'Tech Stack Skills' },
+  {
+    id: 'stat-3',
+    value: PORTFOLIO_PROJECTS.filter((p) => Boolean(p.liveUrl)).length,
+    suffix: '',
+    label: 'Live Deployed Apps',
+  },
 ] as const;
 
 /* Derived – do not edit */

@@ -1,0 +1,319 @@
+{
+  "personalInformation": {
+    "name": "BALAMURUGAN V",
+    "pageTitle": "BALAMURUGAN V – Aspiring Python Full Stack Developer",
+    "role": "ASPIRING PYTHON FULL STACK DEVELOPER",
+    "heroEyebrow": "ASPIRING PYTHON FULL STACK DEVELOPER • PYTHON & DJANGO DEVELOPMENT",
+    "heroRoles": [
+      "PYTHON FULL STACK DEVELOPER",
+      "DJANGO DEVELOPER"
+    ],
+    "email": "itsmebalamurugan07@gmail.com",
+    "phone": "7339493301",
+    "phoneWithCountryCode": "+917339493301",
+    "location": null,
+    "associatedLocationsFromExperienceAndTraining": [
+      "R.S. Puram, Coimbatore",
+      "Coimbatore"
+    ],
+    "availableForWork": true,
+    "availabilityLabel": "Open To New Projects"
+  },
+  "aboutMe": {
+    "eyebrow": "Python · Django · Full Stack Development",
+    "portraitPath": "/media/profile.png",
+    "portraitAlt": "Portrait of BALAMURUGAN V",
+    "portraitCaption": "Aspiring Python Full Stack Developer",
+    "paragraphs": [
+      "Aspiring Full Stack Python Developer with knowledge in front-end and back-end technologies. Interested in building real-world web applications, improving technical skills and contributing to an organization.",
+      "I have developed projects using Python and Django and gained React.js development experience through internship work."
+    ],
+    "technologies": [
+      "Python",
+      "Django",
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "JavaScript",
+      "React.js",
+      "MySQL",
+      "SQLite",
+      "Git",
+      "GitHub"
+    ],
+    "areasOfFocus": [
+      "Python Development",
+      "Django Web Applications",
+      "Full Stack Development"
+    ]
+  },
+  "careerObjective": {
+    "dedicatedSectionExists": false,
+    "heroTagline": "Aspiring Full Stack Python Developer with knowledge in front-end and back-end technologies, interested in building real-world applications and improving skills.",
+    "aboutStatement": "Aspiring Full Stack Python Developer with knowledge in front-end and back-end technologies. Interested in building real-world web applications, improving technical skills and contributing to an organization.",
+    "loaderStatement": "ASPIRING PYTHON FULL STACK DEVELOPER"
+  },
+  "technicalSkills": {
+    "skillCards": [
+      { "name": "Python", "category": "Backend Development" },
+      { "name": "Django", "category": "Web Framework" },
+      { "name": "HTML", "category": "Frontend Markup" },
+      { "name": "CSS", "category": "Frontend Styling" },
+      { "name": "Bootstrap", "category": "CSS Framework" },
+      { "name": "JavaScript", "category": "Programming Language" },
+      { "name": "React.js (Basic)", "category": "Frontend Library" },
+      { "name": "MySQL", "category": "Relational Database" },
+      { "name": "SQLite", "category": "Database Engine" },
+      { "name": "Git", "category": "Version Control" },
+      { "name": "GitHub", "category": "Code Collaboration" }
+    ],
+    "techStackStrip": [
+      "Python",
+      "Django",
+      "HTML",
+      "CSS",
+      "Bootstrap",
+      "JavaScript",
+      "React.js",
+      "MySQL",
+      "SQLite",
+      "Git",
+      "GitHub",
+      "VS Code"
+    ],
+    "grouped": {
+      "programmingLanguages": ["Python", "JavaScript"],
+      "frontend": ["HTML", "CSS", "Bootstrap", "React.js", "React.js (Basic)"],
+      "backend": ["Django", "Python"],
+      "databases": ["MySQL", "SQLite", "SQL"],
+      "tools": ["Git", "GitHub", "VS Code", "AI-assisted tools"]
+    }
+  },
+  "education": {
+    "college": null,
+    "degree": null,
+    "dedicatedEducationSectionExists": false,
+    "training": [
+      {
+        "id": "train-1",
+        "title": "Full Stack Python Developer Training",
+        "institution": "IDM Techpark",
+        "location": "Coimbatore",
+        "period": "August 2025 – May 2026",
+        "points": [
+          "Learned frontend development using HTML, CSS, JavaScript and React.js.",
+          "Learned backend development using Python and Django.",
+          "Practiced database concepts using SQL.",
+          "Built practical web development projects as part of training."
+        ],
+        "skills": [
+          "HTML",
+          "CSS",
+          "Bootstrap",
+          "JavaScript",
+          "React.js",
+          "Python",
+          "Django",
+          "SQL"
+        ]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "shopkart",
+      "kind": "software",
+      "name": "ShopKart – E-Commerce Web Application",
+      "subtitle": "Python & Django Web Application",
+      "category": "Full Stack / Django",
+      "fullDescription": "Developed a full-stack e-commerce web application using Python and Django.",
+      "technologies": ["Python", "Django", "HTML", "CSS", "Bootstrap", "JavaScript", "SQLite"],
+      "features": [],
+      "liveDemoUrl": "https://django-shopkart-okg4.vercel.app/",
+      "githubUrl": null,
+      "imagePath": "/assets/thumbnails/project-1-1.jpg",
+      "fileSystemImagePath": "public/assets/thumbnails/project-1-1.jpg",
+      "additionalImageFiles": [
+        "public/assets/thumbnails/project-1-2.jpg",
+        "public/assets/thumbnails/project-1-3.jpg",
+        "public/assets/thumbnails/project-1-uploaded.jpg"
+      ]
+    },
+    {
+      "id": "harry-the-chicken",
+      "kind": "software",
+      "name": "Harry the Chicken – E-Commerce Web Application",
+      "subtitle": "Python & Django Web Application",
+      "category": "Full Stack / Django",
+      "fullDescription": "Developed a full-stack e-commerce web application using Python and Django.",
+      "technologies": ["Python", "Django", "HTML", "CSS", "Bootstrap", "JavaScript", "SQLite"],
+      "features": [],
+      "liveDemoUrl": "https://chickenproject-beige.vercel.app/",
+      "githubUrl": null,
+      "imagePath": "/assets/thumbnails/project-2-1.jpg",
+      "fileSystemImagePath": "public/assets/thumbnails/project-2-1.jpg",
+      "additionalImageFiles": [
+        "public/assets/thumbnails/project-2-2.jpg",
+        "public/assets/thumbnails/project-2-3.jpg",
+        "public/assets/thumbnails/project-2-uploaded.jpg"
+      ]
+    },
+    {
+      "id": "animal-detection-cv",
+      "kind": "software",
+      "name": "Animal Detection – CV",
+      "subtitle": "Deep Learning Wildlife Monitoring & Alert System",
+      "category": "Computer Vision / AI",
+      "fullDescription": "Developed an autonomous wildlife monitoring system with optical animal detection, real-time warning siren activation, and natural voice alerts.",
+      "technologies": ["Computer Vision", "Deep Learning", "React.js", "Real-Time Alerts"],
+      "features": [],
+      "liveDemoUrl": "https://animaldetection-cv.vercel.app/",
+      "githubUrl": null,
+      "imagePath": "/assets/thumbnails/animal-detection-1.jpg",
+      "fileSystemImagePath": "public/assets/thumbnails/animal-detection-1.jpg",
+      "additionalImageFiles": [
+        "public/assets/thumbnails/animal-detection-2.jpg",
+        "public/assets/thumbnails/animal-detection-3.jpg",
+        "public/assets/thumbnails/animal-detection-uploaded.jpg"
+      ]
+    },
+    {
+      "id": "cocoa-wonderland",
+      "kind": "software",
+      "name": "COCOA WONDERLAND",
+      "subtitle": "Luxury Chocolate E-Commerce Website",
+      "category": "Frontend / E-Commerce",
+      "fullDescription": "A premium luxury chocolate e-commerce website featuring interactive product showcases, chocolate collections, shopping cart, and personalized gift hamper builder.",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "features": [],
+      "liveDemoUrl": "https://cocoawonderland.vercel.app/",
+      "githubUrl": null,
+      "imagePath": "/assets/thumbnails/cocoa-wonderland.jpg",
+      "fileSystemImagePath": "public/assets/thumbnails/cocoa-wonderland.jpg"
+    },
+    {
+      "id": "maison-aura",
+      "kind": "software",
+      "name": "MAISON AURA – Luxury Perfume Website",
+      "subtitle": "Interactive 3D-Inspired Fragrance Showcase",
+      "category": "Frontend / React",
+      "fullDescription": "Designed and developed a premium luxury perfume website featuring elegant product showcases, interactive 3D-inspired perfume bottle animations, six unique fragrance collections, smooth transitions, and a modern responsive user interface.",
+      "technologies": ["HTML", "CSS", "JavaScript", "React"],
+      "features": [],
+      "liveDemoUrl": "https://perfumeaura-plum.vercel.app/",
+      "githubUrl": null,
+      "imagePath": "/assets/thumbnails/maison-aura.jpg",
+      "fileSystemImagePath": "public/assets/thumbnails/maison-aura.jpg"
+    },
+    {
+      "id": "track-vb",
+      "kind": "software",
+      "name": "Track VB",
+      "subtitle": "Career Management & Job Tracking Dashboard",
+      "category": "Web Application",
+      "fullDescription": "Smart career management dashboard to organize job applications, track interviews, and manage your career journey with client-side persistence.",
+      "technologies": [],
+      "features": [],
+      "liveDemoUrl": "https://track-vb.vercel.app/",
+      "githubUrl": null,
+      "imagePath": "/assets/thumbnails/track-vb.jpg",
+      "fileSystemImagePath": "public/assets/thumbnails/track-vb.jpg"
+    },
+    {
+      "id": "student-learnova",
+      "kind": "software",
+      "name": "Student Learnova",
+      "subtitle": "Modern Student Learning Platform",
+      "category": "Web Application",
+      "fullDescription": "A modern student learning platform designed to provide an engaging and user-friendly learning experience.",
+      "technologies": [],
+      "features": [],
+      "liveDemoUrl": "https://studentlearnova.vercel.app/",
+      "githubUrl": null,
+      "imagePath": "/assets/thumbnails/student-learnova.jpg",
+      "fileSystemImagePath": "public/assets/thumbnails/student-learnova.jpg"
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-1",
+      "role": "React Developer Intern",
+      "company": "Krishtech Computers",
+      "location": "R.S. Puram, Coimbatore",
+      "period": "July 2026 – September 2026",
+      "points": [
+        "Developed and improved UI components using React.js.",
+        "Worked with JavaScript, HTML and CSS for frontend development.",
+        "Assisted with UI improvements, coding and debugging using AI-assisted development tools."
+      ],
+      "skills": [
+        "React.js",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "AI-assisted tools"
+      ]
+    }
+  ],
+  "certifications": [],
+  "contactAndSocialLinks": {
+    "email": "itsmebalamurugan07@gmail.com",
+    "mailtoUrl": "mailto:itsmebalamurugan07@gmail.com",
+    "phone": "7339493301",
+    "telUrl": "tel:+917339493301",
+    "whatsapp": {
+      "number": "917339493301",
+      "prefilledMessage": "Hi Balamurugan, I visited your portfolio and would like to get in touch.",
+      "url": "https://wa.me/917339493301?text=Hi%20Balamurugan%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20get%20in%20touch."
+    },
+    "socialMedia": [
+      {
+        "platform": "GitHub",
+        "username": "BALAMURUGAN0717",
+        "url": "https://github.com/BALAMURUGAN0717"
+      },
+      {
+        "platform": "LinkedIn",
+        "username": "balamurugan-v07",
+        "url": "https://linkedin.com/in/balamurugan-v07"
+      }
+    ]
+  },
+  "resume": {
+    "available": false,
+    "filePath": null,
+    "url": null
+  },
+  "otherPortfolioInformation": {
+    "headlineStats": [
+      { "id": "stat-1", "value": 7, "suffix": "", "label": "Projects Built" },
+      { "id": "stat-2", "value": 11, "suffix": "+", "label": "Tech Stack Skills" },
+      { "id": "stat-3", "value": 7, "suffix": "", "label": "Live Deployed Apps" }
+    ],
+    "heroSection": {
+      "headline": "BALAMURUGAN V",
+      "primaryButton": "EXPLORE MY WORK",
+      "secondaryButton": "Get In Touch",
+      "backgroundImage": "/assets/hero-red-bg.jpg",
+      "profilePhoto": "/media/profile.png"
+    },
+    "navigationItems": [
+      { "label": "Projects", "href": "#projects" },
+      { "label": "About", "href": "#about" },
+      { "label": "Experience", "href": "#experience" },
+      { "label": "Training", "href": "#training" },
+      { "label": "Skills", "href": "#skills" },
+      { "label": "Contact", "href": "#contact" }
+    ],
+    "mediaAssets": {
+      "profileImages": [
+        "public/media/profile.png",
+        "public/media/profile.jpg",
+        "public/media/profile.webp",
+        "public/media/profile_original.png"
+      ],
+      "heroBackground": "public/assets/hero-red-bg.jpg",
+      "siteIcon": "public/assets/icon.svg"
+    }
+  }
+}
